@@ -1,0 +1,1 @@
+window.DM_DEMO={"id":"construction-dm","name":"Bniya Group","niche":{"en":"Construction","fr":"Construction & BTP","ar":"البناء والأشغال"},"whatsapp":"212644490110","home":"https://www.digital-motion.ma/{lang}/work/#demos"};
